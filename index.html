@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>R_CALI | أكاديمية ربيع</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Orbitron:wght@500;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --black-hole: #000000;
+            --neon-green: #39ff14;
+            --dark-card: #0b0b0b;
+            --neon-glow: 0 0 10px #39ff14, 0 0 20px rgba(57, 255, 20, 0.5);
+        }
+
+        html { scroll-behavior: smooth; }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Cairo', sans-serif; }
+        h1, h2, h3 { font-family: 'Orbitron', sans-serif; }
+
+        body { background-color: var(--black-hole); color: white; line-height: 1.6; }
+
+        header {
+            background: rgba(0, 0, 0, 0.9);
+            padding: 15px 8%;
+            display: flex; justify-content: space-between; align-items: center;
+            border-bottom: 1px solid var(--neon-green);
+            position: sticky; top: 0; z-index: 1000;
+        }
+
+        .logo { color: var(--neon-green); font-size: 2rem; font-weight: 900; text-shadow: var(--neon-glow); text-decoration: none; }
+
+        /* الواجهة - صورة واضحة جداً */
+        .hero {
+            height: 500px;
+            display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;
+            background: url('https://images.pexels.com/photos/4325445/pexels-photo-4325445.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1') center/cover;
+            border-bottom: 3px solid var(--neon-green);
+        }
+
+        .hero h1 { font-size: 4rem; color: var(--neon-green); text-shadow: 3px 3px 10px #000; }
+        .hero p { font-size: 1.4rem; text-shadow: 2px 2px 5px #000; background: rgba(0,0,0,0.4); padding: 5px 15px; border-radius: 10px; }
+
+        .container { max-width: 1100px; margin: 50px auto; padding: 0 20px; }
+        h2 { text-align: center; margin-bottom: 40px; color: var(--neon-green); text-shadow: var(--neon-glow); }
+
+        /* الهرم */
+        .pyramid-wrapper { display: flex; flex-direction: column; align-items: center; gap: 15px; }
+        .level-block { width: 100%; text-align: center; }
+        .level-header { padding: 25px; border: 1px solid var(--neon-green); clip-path: polygon(10% 0%, 90% 0%, 100% 100%, 0% 100%); transition: 0.3s; }
+        .l4 { width: 45%; background: rgba(57, 255, 20, 0.2); }
+        .l3 { width: 65%; background: rgba(57, 255, 20, 0.15); }
+        .l2 { width: 85%; background: rgba(57, 255, 20, 0.1); }
+        .l1 { width: 100%; background: rgba(255, 255, 255, 0.05); }
+
+        .watch-btn { display: inline-block; margin-top: 10px; color: var(--neon-green); text-decoration: none; border: 1px solid var(--neon-green); padding: 5px 15px; border-radius: 20px; font-size: 0.8rem; transition: 0.3s; }
+        .watch-btn:hover { background: var(--neon-green); color: #000; }
+
+        /* المتجر - صور أيقونات مضمونة */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+        .card { background: var(--dark-card); border: 1px solid #222; padding: 30px; text-align: center; border-radius: 15px; transition: 0.3s; }
+        .card:hover { border-color: var(--neon-green); transform: translateY(-5px); }
+
+        /* بديل الصورة: أيقونة كبيرة بخلفية */
+        .product-icon-box {
+            width: 100%; height: 150px; background: #1a1a1a; display: flex; align-items: center; justify-content: center;
+            font-size: 5rem; border-radius: 10px; margin-bottom: 15px; border: 1px dashed var(--neon-green);
+        }
+
+        .price { font-size: 1.8rem; color: var(--neon-green); font-weight: 900; margin-bottom: 15px; display: block; }
+        .buy-link { display: inline-block; padding: 10px 30px; border: 2px solid var(--neon-green); color: var(--neon-green); text-decoration: none; font-weight: bold; border-radius: 5px; transition: 0.3s; }
+        .buy-link:hover { background: var(--neon-green); color: #000; }
+
+        /* التعليقات */
+        .comment-section { margin-top: 80px; padding: 30px; background: #050505; border-radius: 15px; border: 1px solid #222; }
+        .comment-display { margin-bottom: 20px; }
+        .single-comment { background: #111; padding: 15px; border-radius: 10px; margin-bottom: 10px; border-right: 4px solid var(--neon-green); }
+        .comment-form input, .comment-form textarea { width: 100%; padding: 12px; margin-bottom: 10px; background: #000; border: 1px solid #333; color: #fff; border-radius: 5px; }
+        .submit-btn { width: 100%; padding: 12px; background: var(--neon-green); color: #000; border: none; font-weight: bold; cursor: pointer; border-radius: 5px; }
+
+        footer { text-align: center; padding: 40px; color: #444; border-top: 1px solid #111; margin-top: 40px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <a href="#" class="logo">R_CALI</a>
+    <div style="font-family: 'Cairo';">أكاديمية التدريب الحر</div>
+</header>
+
+<section class="hero">
+    <h1>R_CALI SYSTEM</h1>
+    <p>تعلم الكاليستنكس من الصفر مع ربيع</p>
+</section>
+
+<div class="container">
+
+    <section id="pyramid">
+        <h2>هرم المستويات</h2>
+        <div class="pyramid-wrapper">
+            <div class="level-block"><div class="level-header l4"><h3>LEVEL 04</h3><p>Planche</p><a href="https://www.youtube.com/results?search_query=planche" target="_blank" class="watch-btn">▶ شاهد الفيديو</a></div></div>
+            <div class="level-block"><div class="level-header l3"><h3>LEVEL 03</h3><p>Muscle Up</p><a href="https://www.youtube.com/results?search_query=muscle+up" target="_blank" class="watch-btn">▶ شاهد الفيديو</a></div></div>
+            <div class="level-block"><div class="level-header l2"><h3>LEVEL 02</h3><p>Handstand</p><a href="https://www.youtube.com/results?search_query=handstand" target="_blank" class="watch-btn">▶ شاهد الفيديو</a></div></div>
+            <div class="level-block"><div class="level-header l1"><h3>LEVEL 01</h3><p>Basics</p><a href="https://www.youtube.com/results?search_query=calisthenics+basics" target="_blank" class="watch-btn">▶ شاهد الفيديو</a></div></div>
+        </div>
+    </section>
+
+    <h2 style="margin-top: 80px;">متجر الأدوات</h2>
+    <div class="grid">
+        <div class="card">
+            <div class="product-icon-box">🪵</div>
+            <h3>مقابض باراليت</h3>
+            <span class="price">180 SAR</span>
+            <a href="https://www.amazon.sa/s?k=parallettes" target="_blank" class="buy-link">شراء من أمازون</a>
+        </div>
+        <div class="card">
+            <div class="product-icon-box">⭕</div>
+            <h3>حلقات جمباز</h3>
+            <span class="price">210 SAR</span>
+            <a href="https://www.amazon.sa/s?k=gymnastic+rings" target="_blank" class="buy-link">شراء من أمازون</a>
+        </div>
+        <div class="card">
+            <div class="product-icon-box">🏗️</div>
+            <h3>باور تاور</h3>
+            <span class="price">650 SAR</span>
+            <a href="https://www.amazon.sa/s?k=power+tower" target="_blank" class="buy-link">شراء من أمازون</a>
+        </div>
+        <div class="card">
+            <div class="product-icon-box">🎽</div>
+            <h3>سترة أوزان</h3>
+            <span class="price">320 SAR</span>
+            <a href="https://www.amazon.sa/s?k=weighted+vest" target="_blank" class="buy-link">شراء من أمازون</a>
+        </div>
+        <div class="card">
+            <div class="product-icon-box">⛓️</div>
+            <h3>حزام أوزان</h3>
+            <span class="price">130 SAR</span>
+            <a href="https://www.amazon.sa/s?k=dip+belt" target="_blank" class="buy-link">شراء من أمازون</a>
+        </div>
+        <div class="card">
+            <div class="product-icon-box">🎗️</div>
+            <h3>حبال مقاومة</h3>
+            <span class="price">95 SAR</span>
+            <a href="https://www.amazon.sa/s?k=resistance+bands" target="_blank" class="buy-link">شراء من أمازون</a>
+        </div>
+    </div>
+
+    <section class="comment-section">
+        <h3>تعليقات المجتمع</h3>
+        <div id="comments-list" class="comment-display">
+            <div class="single-comment"><strong>ربيع:</strong> أهلاً بكم أبطال الكاليستنكس!</div>
+        </div>
+        <form id="commentForm">
+            <input type="text" id="nameInput" placeholder="اسمك" required>
+            <textarea id="msgInput" rows="3" placeholder="تعليقك..." required></textarea>
+            <button type="submit" class="submit-btn">نشر</button>
+        </form>
+    </section>
+
+</div>
+
+<footer>
+    <p>حقوق التصميم محفوظة لـ R_CALI &copy; 2026</p>
+</footer>
+
+<script>
+    document.getElementById('commentForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        const name = document.getElementById('nameInput').value;
+        const msg = document.getElementById('msgInput').value;
+        const div = document.createElement('div');
+        div.className = 'single-comment';
+        div.innerHTML = `<strong>${name}:</strong> ${msg}`;
+        document.getElementById('comments-list').appendChild(div);
+        this.reset();
+    });
+</script>
+
+</body>
+</html>
